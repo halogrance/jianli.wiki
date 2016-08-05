@@ -5,7 +5,7 @@
 出生日期：	1991年3月 5日 	居 住 地： 	上海-徐汇区	
 工作年限：	3-4年	电子邮件：	halogrance@163.com 	
 手    机： 	15102189665	
-目前薪资：	月薪  8000-9999  人民币	
+目前薪资：	月薪  10000  人民币	
 地    址： 	
 个人主页：	
 关 键 词： 	JAVA 开发 大数据 
@@ -15,7 +15,7 @@ QQ：
 具有多年j2se,j2ee开发经验，有一定的Android开发经验，熟练struts,hibernate,spring,Mybatis熟练Mysql,oracle,db2数据库,熟练Extjs,JS，autoIT,有大数据系统优化思想和中间件操作经验，熟练使用weblogic,tomcat，熟练使用eclipse,CRT,native,dbvisur,webstorm,LoadRunner,并熟悉Unix环境下的服务配置，调试操作，善于钻研技术难题，对工作充满热情。 
 
 求职意向
-到岗时间：	一个月内
+到岗时间：	立即到岗
 工作性质：	全职
 希望行业：	互联网/电子商务；计算机软件；网络游戏
 目标地点：	上海
